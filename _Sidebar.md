@@ -1,6 +1,6 @@
 [Utils](https://github.com/pbl007/PBLabToolkit/wiki/Utils)
 ---
-Non-uniform pixel offset 
+[Non-uniform pixel offset](https://github.com/pbl007/PBLabToolkit/wiki/Non-Uniform-pixel-offset)
 ***
 [Blood Flow](https://github.com/pbl007/PBLabToolkit/wiki/Blood-Flow-Analysis)
 ---
