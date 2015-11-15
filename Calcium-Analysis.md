@@ -1,0 +1,1 @@
+Here you will find different pieces of code needed to correct for motion, denoise, mark/detect ROI etc as needed for imaging Calcium dynamics
