@@ -1,1 +1,1 @@
-PBLab
+![PBLab](http://pblab.tau.ac.il/en/wp-content/uploads/2013/04/PBlab-logo-TAU1.png)
