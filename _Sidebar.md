@@ -4,6 +4,6 @@
 ***
 [Blood Flow](https://github.com/pbl007/PBLabToolkit/wiki/Blood-Flow-Analysis)
 ---
-ArbScan
+[ArbScan Analysis](https://github.com/pbl007/PBLabToolkit/wiki/ArbScan-Analysis)
 ***
 [Calcium Imaging](https://github.com/pbl007/PBLabToolkit/wiki/Calcium-Analysis)
