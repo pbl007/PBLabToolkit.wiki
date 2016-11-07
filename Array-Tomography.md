@@ -12,5 +12,5 @@ Also add the imreadBioFormat directory to your Matlab path and make.
 
 Finally restart Matlab and the BioFormat reader should be ready.
 
-## collecting ets files into a stack for each channel. 
+## Collecting ets files from an Olympus CellCens imaging session into a stack (one stack per channel). 
 This step depends on the way the ets file was generated and its content (how many planes, time points etc) so the script gatherStackFromMultiEtsFiles.m is provided as an example.
