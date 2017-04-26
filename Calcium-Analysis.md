@@ -1,4 +1,3 @@
-# Calcium Analysis
 ### Wrapper scripts by Amos Gedalyahu, Lior Golgher and Hagai Hargil
 ### Main analysis method by EP's CNMF algorithm
 
@@ -9,12 +8,12 @@ The algorithm expects one or more `.tif` files as inputs. The first step of the 
 The input `.tif` files can be located in different folders, but each time one runs the algorithm all of the `.tif`s should be of the same field of view. Otherwise EP's algorithm won't be able to analyze them correctly.
 
 ### Running the script
-The main script is called `main_RunCalciumPipeline.m`, and is located in `/data/MatlabCode/PBLabToolkit/CalciumDataAnalysis`. When running the script, the first GUI that opens asks the user to define the main folder that contains all the data, i.e. the parent folder that contains all `.tif` files that will be analyzed in the current session.
+The main script is called `main_RunCalciumPipeline.m`, and is located in `/data/MatlabCode/PBLabToolkit/CalciumDataAnalysis`. When running the script, the first GUI that opens asks the user to define the main folder that contains all the data, i.e. the parent folder that contains all `.tif` files that will be analyzed in the current session. The results of the algorithm will be saved in this folder, in a newly-generated `/results/` folder.
 
 After choosing the folder, a second GUI will open, asking the user to choose the specific `.tif`s to analyze. One can also choose a full folder to analyze.
 
 From this point on the algorithm will run for at least several minutes, first separating the channels in the `.tif` and then finding the actual active components in the data. Then, a third GUI (made by EP) will open, asking the user to better define the actual cells to be analyzed. After changing the parameters close the GUI to make the algorithm move onward with the analysis. This is the last needed intervention from the user.
 
 ### Output
-The final output of the algorithm is a structured array, `EP_FILES_COMPILED`, containing the data after basic analysis and segmentation. 
+The final output of the algorithm is a structured array, `EP_FILES_COMPILED`, containing the data after basic analysis and segmentation. It will be saved in the `/results/` folder under the main folder.
 
