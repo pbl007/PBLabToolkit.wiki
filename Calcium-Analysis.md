@@ -9,6 +9,16 @@ The input `.tif` files can be located in different folders, but each time one ru
 
 The analog file containing the data from the speedometer and puff stimulations should be located in the same folder of the `.tif` stack.
 
+#### Assumptions of input:
+* `.tif` file.
+* Same FOV for all files (EP's assumption).
+* Can be loaded into memory (less than ~200 GB currently).
+* Two data channels only. This can be changed quite easily, though.
+* First data channel contains the actual Calcium data.
+* 30 FPS (not used currently).
+
+
+
 ---
 
 ### Running the script
