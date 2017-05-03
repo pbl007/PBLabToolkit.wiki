@@ -1,6 +1,9 @@
 ### Wrapper scripts by Amos Gedalyahu, Lior Golgher and Hagai Hargil
 ### Main analysis method by EP's CNMF algorithm
 
+## Dependencies
+The main dependency is [CVX](http://cvxr.com/cvx/download/).
+
 ## Operation
 ### Inputs
 The algorithm expects one or more `.tif` files as inputs. The first step of the algorithm is to separate the Calcium data channel from the rest of the imaging channels. The algorithm currently assumes that this data channel is the first channel (green in PBLab's 2P microscope).
