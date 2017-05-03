@@ -2,7 +2,7 @@
 ### Main analysis method by EP's CNMF algorithm
 
 ## Dependencies
-The main dependency is [CVX](http://cvxr.com/cvx/download/).
+The main dependency is [CVX](http://cvxr.com/cvx/download/). Other dependencies are listed in the main page of [`ca_source_extraction`](https://github.com/epnev/ca_source_extraction#dependencies).
 
 ## Operation
 ### Inputs
