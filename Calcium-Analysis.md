@@ -46,3 +46,4 @@ The final output of the algorithm is a structured array, `EP_FILES_COMPILED`, co
 `run_pipeline.m`, `for` loop starting at around line 15 - 
 `fullname = files(i).filename`
 `normcorre_batch(files(i).name, options_...)` (at two locations).
+5. Comment out unnecessary `fprintf`s - lines 107 and 119 in `run_CNMF_patches.m`.
