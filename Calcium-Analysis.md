@@ -35,3 +35,14 @@ From this point on the algorithm will run for at least several minutes, first se
 ### Output
 The final output of the algorithm is a structured array, `EP_FILES_COMPILED`, containing the data after basic analysis and segmentation. It will be saved in the `/results/` folder under the main folder.
 
+### Editorial note - Parameters changed in EP's algorithm:
+1. Change the max component size in the GUI:
+`utilities/gui_components.m`, line 40
+2. Adding prints before and after start of GUI:
+`run_pipeline.m`, lines 132 & 136.
+3. Remove the `clear` and folder selection GUI:
+`run_pipeline.m`, start.
+4. Allow the code to work with data that was already loaded into the workspace:
+`run_pipeline.m`, `for` loop starting at around line 15 - 
+`fullname = files(i).filename`
+`normcorre_batch(files(i).name, options_...)` (at two locations).
