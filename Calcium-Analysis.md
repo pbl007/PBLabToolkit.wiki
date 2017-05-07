@@ -35,6 +35,8 @@ From this point on the algorithm will run for at least several minutes, first se
 ### Output
 The final output of the algorithm is a structured array, `EP_FILES_COMPILED`, containing the data after basic analysis and segmentation. It will be saved in the `/results/` folder under the main folder.
 
+---
+
 ### Editorial note - parameters changed in EP's algorithm:
 1. Change the max component size in the GUI:
 `utilities/gui_components.m`, line 40
