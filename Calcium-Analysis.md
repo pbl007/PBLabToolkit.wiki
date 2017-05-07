@@ -6,7 +6,7 @@ The main dependency is [CVX](http://cvxr.com/cvx/download/). Other dependencies 
 
 ## Operation
 ### Inputs
-The algorithm expects one or more `.tif` files as inputs. The first step of the algorithm is to separate the Calcium data channel from the rest of the imaging channels. The algorithm currently assumes that this data channel is the first channel (green in PBLab's 2P microscope).
+The algorithm expects one or more `.tif` files as inputs. The first step of the algorithm is to separate the Calcium data channel from the rest of the imaging channels. The algorithm currently assumes that this data channel is the first channel (green in PBLab's 2P microscope). There's a parameter called `numOfChannels` in the main script that controls the number of channels that were recorded on the `.tif` file, make sure to update it.
 
 The input `.tif` files can be located in different folders, but each time one runs the algorithm all of the `.tif`s should be of the same field of view. Otherwise EP's algorithm won't be able to analyze them correctly.
 
@@ -16,7 +16,6 @@ The analog file containing the data from the speedometer and puff stimulations s
 * `.tif` file.
 * Same FOV for all files (EP's assumption).
 * Can be loaded into memory (less than ~200 GB currently).
-* Two data channels only. This can be changed quite easily, though.
 * First data channel contains the actual Calcium data.
 * Analog files in the same folder as `.tif` file, containing `analog` in their filename and structured as a [X by 2] vector.
 
