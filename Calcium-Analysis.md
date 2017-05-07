@@ -18,8 +18,7 @@ The analog file containing the data from the speedometer and puff stimulations s
 * Can be loaded into memory (less than ~200 GB currently).
 * Two data channels only. This can be changed quite easily, though.
 * First data channel contains the actual Calcium data.
-* 30 FPS (not used currently).
-* Analog files in the same folder as `.tif` file, containing `analog` in their filename and structured as a (X by 2) vector.
+* Analog files in the same folder as `.tif` file, containing `analog` in their filename and structured as a [X by 2] vector.
 
 ---
 
