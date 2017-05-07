@@ -35,7 +35,7 @@ From this point on the algorithm will run for at least several minutes, first se
 ### Output
 The final output of the algorithm is a structured array, `EP_FILES_COMPILED`, containing the data after basic analysis and segmentation. It will be saved in the `/results/` folder under the main folder.
 
-### Editorial note - Parameters changed in EP's algorithm:
+### Editorial note - parameters changed in EP's algorithm:
 1. Change the max component size in the GUI:
 `utilities/gui_components.m`, line 40
 2. Adding prints before and after start of GUI:
@@ -47,3 +47,4 @@ The final output of the algorithm is a structured array, `EP_FILES_COMPILED`, co
 `fullname = files(i).filename`
 `normcorre_batch(files(i).name, options_...)` (at two locations).
 5. Comment out unnecessary `fprintf`s - lines 107 and 119 in `run_CNMF_patches.m`.
+6. Increase maximal size of cells - line 233 in `deconvolution/MCMC/cont_ca_sampler.m`, and line 40 in `utilities/gui_components.m`.
