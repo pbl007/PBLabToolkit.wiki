@@ -48,3 +48,4 @@ The final output of the algorithm is a structured array, `EP_FILES_COMPILED`, co
 `normcorre_batch(files(i).name, options_...)` (at two locations).
 5. Comment out unnecessary `fprintf`s - lines 107 and 119 in `run_CNMF_patches.m`.
 6. Increase maximal size of cells - line 233 in `deconvolution/MCMC/cont_ca_sampler.m`, and line 40 in `utilities/gui_components.m`.
+7. Delete `clear`, `gcp`, `foldername`, `files`, `FOV` and `numFiles` from the start of `run_pipeline.m`.
