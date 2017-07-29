@@ -40,12 +40,12 @@ The final output of the algorithm is a structured array, `EP_FILES_COMPILED`, co
 `utilities/gui_components.m`, line 40
 2. Adding prints before and after start of GUI:
 `run_pipeline.m`, lines 132 & 136.
-3. Remove the `clear` and folder selection GUI:
-`run_pipeline.m`, start.
+3. Remove the `clear`, `files`, `FOV` and `numFiles` and folder selection GUI at the start of `run_pipeline.m`.
 4. Allow the code to work with data that was already loaded into the workspace:
 `run_pipeline.m`, `for` loop starting at around line 15 - 
 `fullname = files(i).filename`
 `normcorre_batch(files(i).name, options_...)` (at two locations).
 5. Comment out unnecessary `fprintf`s - lines 107 and 119 in `run_CNMF_patches.m`.
 6. Increase maximal size of cells - line 233 in `deconvolution/MCMC/cont_ca_sampler.m`, and line 40 in `utilities/gui_components.m`.
-7. Delete `clear`, `gcp`, `foldername`, `files`, `FOV` and `numFiles` from the start of `run_pipeline.m`.
+7. Delete the `jsf` variable from `plot_contours.m` and remove its calculation from the end of that file.
+8. Line 44 of `run_pipeline.m`, change the fr variable to be `floor(header.fps);`
