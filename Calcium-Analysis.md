@@ -37,7 +37,7 @@ The final output of the algorithm is a structured array, `EP_FILES_COMPILED`, co
 
 ### Editorial note - parameters changed in EP's algorithm:
 1. Change the max component size in the GUI:
-`utilities/gui_components.m`, line 40
+`utilities/gui_components.m`, line 40, line 233 in `deconvolution/MCMC/cont_ca_sampler.m`
 2. Adding prints before and after start of GUI:
 `run_pipeline.m`, lines 132 & 136.
 3. Remove the `clear`, `files`, `FOV` and `numFiles` and folder selection GUI at the start of `run_pipeline.m`.
@@ -45,7 +45,6 @@ The final output of the algorithm is a structured array, `EP_FILES_COMPILED`, co
 `run_pipeline.m`, `for` loop starting at around line 15 - 
 `fullname = files(i).filename`
 `normcorre_batch(files(i).name, options_...)` (at two locations).
-5. Comment out unnecessary `fprintf`s - lines 107 and 119 in `run_CNMF_patches.m`.
-6. Increase maximal size of cells - line 233 in `deconvolution/MCMC/cont_ca_sampler.m`, and line 40 in `utilities/gui_components.m`.
-7. Delete the `jsf` variable from `plot_contours.m` and remove its calculation from the end of that file.
-8. Line 44 of `run_pipeline.m`, change the fr variable to be `floor(header.fps);`
+5. Comment out unnecessary `fprintf`s - lines 107 and 119 in `run_CNMF_patches.m`, lines 293 and 404 in `update_temporal_components.m`
+6. Delete the `jsf` variable from `plot_contours.m` and remove its calculation from the end of that file.
+7. Line 44 of `run_pipeline.m`, change the fr variable to be `floor(header.fps);`
