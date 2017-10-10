@@ -1,4 +1,16 @@
 ### Wrapper scripts by Amos Gedalyahu, Lior Golgher and Hagai Hargil
+
+### Pipeline for [CaImMan](https://github.com/simonsfoundation/CaImAn)
+Following are the current instructions on how to run the OnACID script on our data. While still in its early phases, the pipeline should produce the necessary output for further post-processing.
+
+1. Connect to my (Hagai's) VNC session at port number 1 (that is `132.66.42.105:1`). You should see a PyCharm window open. If it's not there, run PyCharm by writing in the console `/data/Software/PyCharm/pycharm-community-2017.2.3/bin/pycharm.sh &`.
+2. Open the `main_pipeline.py` script and run it by pressing the green triangle in the top-right corner of the screen.
+3. You'll be prompted to choose a `.tif` file. Do so - currently you can only choose a single file. 
+4. The pipeline should finish without any further errors or prompts. You can inspect the movie as it plays - if it seems like the motion correction didn't work disable it, by setting the `mot_corr` parameter to `False`.
+5. Verify that the output file was indeed saved in the same folder of the input `.tif`. The file should have the same filename, with an `OnACID` string attached to it and a `.npz` suffix.
+
+
+
 ### Main analysis method by EP's CNMF algorithm
 
 ## Dependencies
